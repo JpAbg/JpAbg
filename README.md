@@ -3,9 +3,11 @@
 I'm Jean Paul Abou Gharib, an undergraduate student at the Lebanese University.
 
 ## 🛠 Skills
-- C++  
-- Python  
+- C++
+- Java
+- Python
+- Assembly  
 - JavaScript  
 - HTML  
-- CSS  
-- Git
+- CSS
+- SQL
